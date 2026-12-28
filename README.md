@@ -44,6 +44,7 @@ These are company systems, so the code is private.
 | **[Near Me](https://github.com/Galomer310/Near-Me)** · [live](https://galomer310.github.io/Near-Me/) | Finds useful places around you | React, TypeScript, Google Maps API |
 | **Magani** (private) | Order management for a small business that makes handmade awards | React, TypeScript, Node.js, PostgreSQL, Drizzle |
 | **Weekend Warrior** (private) | An app for off-road riders: maintenance, encrypted documents and trips | React, TypeScript, Express, PostgreSQL, Three.js |
+| **Kids' science videos** (in progress) | Short animated science videos for ages 6–12, in Hebrew and English. The pilot episode is made, not yet published | JavaScript, HTML, Python, FFmpeg |
 
 ## Tools I use
 
