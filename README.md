@@ -1,115 +1,59 @@
-<h1 align="center">Hey there! 👋 <img src="https://github.com/Galomer310/Galomer310/blob/main/icons/Hi.gif" width="28px"/>, I'm <strong>Gal Omer</strong></h1>
-
-<h2 align="center">
-  <img src="https://komarev.com/ghpvc/?username=Galomer310&color=dc143c&style=for-the-badge" alt="Profile Views" height="21">
-  &nbsp; A Fullstack Developer &nbsp;
-  <a href="https://galomer310.github.io/Portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-543DE0?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio" height="22">
-  </a>
-</h2>
-
-<div align="center">
-  <img alt="GIF" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExZW45OWF3czZ2aHlkc3V2bDE4NHllbjBvMmNjdmFraW91ZjRiOHoxcCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qgQUggAC3Pfv687qPC/giphy.gif" />
-</div>
-
----
-
-### 👋 Welcome to my GitHub profile!
-
-I'm **Gal**, a passionate **Full Stack Developer** who loves designing and building end-to-end web applications — from crafting clean, responsive UIs to implementing secure and scalable backend systems.
-
----
-
-## 🧠 About Me
-
-- 💻 I specialize in creating **modern web apps** with a focus on clean code, usability, and performance.
-- 🌍 I’m currently based in **Portugal**, working on fullstack projects and data-driven applications.
-- 🚀 I’m always learning — currently exploring **Next.js** and **cloud deployments** (Render, AWS).
-
-### 🧩 My Main Tech Stack
-- **Frontend:** React, TypeScript, Redux, Vite, HTML, CSS, JavaScript, Python  
-- **Backend:** Node.js, Express, PostgreSQL (NeonDB)  
-- **Authentication:** JWT (access + refresh), bcrypt  
-- **APIs & Data:** RESTful APIs, Zod validation  
-
----
-
-## 🚀 Featured Project — Smart-Plate 🍽️
-
-**Smart-Plate** is a full-stack web platform for personalized nutrition and coaching, featuring separate **Admin** and **User** portals.  
-
-### 🔧 Admin Dashboard
-- Add and manage users (name, email, plan duration, BMI).
-- Auto-calculate and color-code BMI (green/yellow/red).
-- Filter users by **name / age / plan / BMI**.
-- View user details, send messages, or remove users from programs.
-- Modular and responsive UI for maintainability.
-
-### 👩‍💻 User Portal (Personal Area)
-- Secure login with **plan-aware access control** (diet window enforcement).
-- First-time **questionnaire** to gather health goals and data.
-- Live **plan header** with calendar and “day counter”.
-- Interactive **Plate Planner** divided by:
-  - 🥦 50% Dietary Fiber  
-  - 🍗 20% Protein  
-  - 🥑 15% Fat  
-  - 🍞 15% Complex Carbs  
-- **Shopping/Menu card:** toggle between shopping list and saved meals view.
-
-### 🛠️ Backend Highlights
-- Built with Node.js + Express + **PostgreSQL (NeonDB)**.
-- Secure JWT auth with **httpOnly refresh cookies**.
-- Structured routes: `auth`, `admin`, `user`.
-- Schema validation via **Zod**, and CORS for safe frontend interaction.
-
----
-
-## 🌱 What I'm Working On
-- Enhancing Smart-Plate UX with **modular components** and **responsive design**.
-- Adding **meal tracking and notes** with persistent caching.
-- Expanding the Admin dashboard with **analytics and messaging**.
-- Building a new **Next.js project** for hands-on learning in SSR/SSG.
-
----
-
-## 📈 GitHub Stats
-<div align="center">
-
-  ![](https://github-readme-stats.vercel.app/api?username=Galomer310&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true)
-
-  ![](https://github-readme-streak-stats.herokuapp.com/?user=Galomer310&theme=tokyonight&hide_border=false)
-
-  ![](https://github-readme-stats.vercel.app/api/top-langs/?username=Galomer310&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-  ![](https://github-readme-activity-graph.vercel.app/graph?username=Galomer310&theme=tokyo-night)
-</div>
-
----
-
-## 📬 Get in Touch
+<h1 align="center">Hi, I'm Gal Omer 👋</h1>
 
 <p align="center">
-  <a href="mailto:galomer6708@gmail.com"><img src="https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
-  <a href="https://www.linkedin.com/in/gal-omer/"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://twitter.com/yourhandle"><img src="https://img.shields.io/badge/Twitter-lightblue?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter"></a>
+  <strong>Full-stack developer · VP Development at A. Keren Psagot · Israel</strong>
 </p>
 
-📧 **Email:** [galomer6708@gmail.com]  
-💼 **LinkedIn:** [linkedin.com/in/gal-omer](https://www.linkedin.com/in/gal-omer)  
-🌐 **Portfolio:** [galomer310.github.io/Portfolio](https://galomer310.github.io/Portfolio/)
+<p align="center">
+  <a href="https://gal-omer-offroad.onrender.com"><img src="https://img.shields.io/badge/Portfolio-Take_a_drive-1f3a5f?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/gal-omer/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:galomer6708@gmail.com"><img src="https://img.shields.io/badge/Email-c0392b?style=for-the-badge" alt="Email"></a>
+</p>
 
----
+<p align="center">
+  <a href="https://gal-omer-offroad.onrender.com">
+    <img src="assets/offroad-portfolio.png" alt="My portfolio: an off-road buggy in a small 3D desert" width="800">
+  </a>
+  <br>
+  <sub>My portfolio is a small desert you can drive through. It may take a moment to load.</sub>
+</p>
 
-## 💡 Fun Section
-<details>
-  <summary>Click for a random joke 😄</summary>
-  <div align="center">
+## About me
 
-  ![Jokes Card](https://readme-jokes.vercel.app/api?theme=halloween)
+I studied chemistry, moved into software through an intensive bootcamp in 2024, and have been building ever since. After two full-stack internships, I now lead a team of three at A. Keren Psagot, a transport company, and still write code every day.
 
-  </div>
-</details>
+Most of what I know I learned by building things people use, and by fixing them when they broke. I enjoy problems I don't yet know how to solve, and people I can learn from.
 
----
+## What I work on
 
-⭐️ *Thanks for visiting — feel free to follow or reach out if you’d like to collaborate!*  
+These are company systems, so the code is private.
+
+| Project | What it does | Built with |
+|---|---|---|
+| **Kiryat Ata school transport** | Plans and dispatches school rides for the municipality, with an app for drivers, escorts and parents | Python, TypeScript, Fastify, React, PostgreSQL, Capacitor |
+| **Shikum Psagot** | Coordinates taxi rides to treatment for Ministry of Defense rehabilitation patients. Built together with a developer on my team | Internal system |
+| **Bus trip intake** | Turns orders from email and WhatsApp into drafts that a client can confirm and sign. Started by a developer on my team; I continue its development | Python, Flask, Claude API, WhatsApp Cloud API |
+| **[hasaot.co.il](https://hasaot.co.il)** | The company website. I redesigned it, including a 3D bus ride that moves as you scroll | React, TypeScript, Three.js, FastAPI |
+
+## My own projects
+
+| Project | What it is | Built with |
+|---|---|---|
+| **[Off-road portfolio](https://github.com/Galomer310/gal-omer-offroad)** · [live](https://gal-omer-offroad.onrender.com) | A 3D driving game that is also my portfolio, with a guestbook, a daily lap board and generated music | TypeScript, Three.js, Rapier, Express, PostgreSQL |
+| **Investments** · [frontend](https://github.com/Galomer310/StockTrack-frontend) · [backend](https://github.com/Galomer310/StockTracker-backend) · [video](https://youtu.be/XTYVHmeUiLY) | A social investing game with virtual money and real market prices. It began as my bootcamp final project | React, Redux, TypeScript, Express, PostgreSQL |
+| **[Near Me](https://github.com/Galomer310/Near-Me)** · [live](https://galomer310.github.io/Near-Me/) | Finds useful places around you | React, TypeScript, Google Maps API |
+| **Magani** (private) | Order management for a small business that makes handmade awards | React, TypeScript, Node.js, PostgreSQL, Drizzle |
+| **Weekend Warrior** (private) | An app for off-road riders: maintenance, encrypted documents and trips | React, TypeScript, Express, PostgreSQL, Three.js |
+
+## Tools I use
+
+- **Languages:** TypeScript, JavaScript, Python, SQL
+- **Front end:** React, Redux, Vite, Three.js, Hebrew and English (RTL) interfaces, accessibility
+- **Back end:** Node.js, Express, Fastify, Flask, REST APIs, WebSockets
+- **Data:** PostgreSQL (Neon), Drizzle, pandas
+- **Infrastructure:** Render, AWS (ECS, S3), Docker, GitHub Actions
+- **Integrations:** Claude API, OpenAI API, WhatsApp Cloud API, Microsoft Graph, Google Maps
+
+## Get in touch
+
+Happy to talk about work, ideas or off-road riding: [galomer6708@gmail.com](mailto:galomer6708@gmail.com) or [LinkedIn](https://www.linkedin.com/in/gal-omer/).
