@@ -33,7 +33,7 @@ These are company systems, so the code is private.
 | **Kiryat Ata school transport** | Plans and dispatches school rides for the municipality, with an app for drivers, escorts and parents | Python, TypeScript, Fastify, React, PostgreSQL, Capacitor |
 | **Shikum Psagot** | Coordinates taxi rides to treatment for Ministry of Defense rehabilitation patients. Built together with a developer on my team | Internal system |
 | **Bus trip intake** | Turns orders from email and WhatsApp into drafts that a client can confirm and sign. Started by a developer on my team; I continue its development | Python, Flask, Claude API, WhatsApp Cloud API |
-| **[hasaot.co.il](https://hasaot.co.il)** | The company website. I redesigned it, including a 3D bus ride that moves as you scroll | React, TypeScript, Three.js, FastAPI |
+| **[hasaot.co.il](https://hasaot.co.il)** | The company website. I built it, from the content management to a 3D bus ride that moves as you scroll | React, TypeScript, Three.js, FastAPI, PostgreSQL |
 
 ## My own projects
 
